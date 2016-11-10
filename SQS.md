@@ -5,20 +5,24 @@ setup and manage
 
 ## Queue Requests
 - Simple Interface
+
 ### Basic Message Ops
 - SendMessage
 - ReceiveMessage
 - DeleteMessage
 - ChangeMessageVisibility
+
 ### Batch Message Ops
 - SendMessageBatch
 - DeleteMessageBatch
 - ChangeMessageVisibilityBatch
+
 ### Basic Queue Management
 - CreateQueue
 - ListQueue
 - DeleteQueue
 - PurgeQueue
+
 ### Advanced Queue Management
 - SetQueueAttributes
 - GetQueueAttributes
