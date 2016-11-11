@@ -48,3 +48,17 @@
   - maintains state
     - implement "get the lastest state"
 
+# AWS SDKs
+- deciders
+- activities
+- workflow starters
+
+- monitoring & reporting tools: use visibility operations
+
+# Flow Framework
+- enhanced SDK on SWF
+
+# HTTP Service API
+- service operations
+- to dev own lib
+# Dev Env
