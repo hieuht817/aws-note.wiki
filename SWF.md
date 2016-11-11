@@ -181,7 +181,53 @@
 - waiting human tasks & reporting heartbeats from an activity task
 - SNS: create topic, subscribe a user, publish message
 
+- emulate a "human task" workflow
+  - human perform some action, then with SWF -> next activity
+
+## Workflow
+1. Get subscription address (email/SMS) from the user
+2. create SNS topic, subscribe the endpoint to topic
+3. Wait for user to confirm
+4. after confirm, publish congratulatory message to the topic
+
+- how to provide activity results upon completion
+- how to pass input
+
+## SDK 
+- include SDK
+- configuring session
+  - credentials
+
+## registering SWF domain
+  - used by both
+    - workflow
+    - activities code
+
 ## Implementing the Workflow
-## Implementing the Activitlies
-## Implementing the Activitlies Task Poller
+### Design
+- the flow
+  - get a subscription address
+  - create SNS topic, subscribe the endpoint
+  - wait confirmation
+  - publish congratz msg to the topic
+- each as an Activity
+- scheduling
+- coordinating data transfer
+
+#### Activity
+1. get_contact_activity
+2. subscribe_topic_activity
+3. wait_for_confirmation_activity
+4. send_result_activity
+- sequent order
+- pipe output
+
+
+### Setup Workflow Code
+### Registering
+### Polling for Decisions
+### Starting Execution
+### 
+## Implementing the Activities
+## Implementing the Activities Task Poller
 ## Running the Workflow
