@@ -168,7 +168,49 @@
 ## Launching Deciders
 
 # Start WF Executions
+- StartWorkflowExecution
+  - workflowId (string)
+  - runId: auto gen unique system identifier
+  - input: string
+  - executionStartToCloseTimeout
+  - taskStartToCloseTimeout
+
+```js
+https://swf.us-east-1.amazonaws.com
+StartWorkflowExecution
+{
+  "domain" : "867530901",
+  "workflowId" : "20110927-T-1",
+  "workflowType" : {
+    "name" : "customerOrderWorkflow", "version" : "1.1"
+  },
+  "taskList" : { "name" : "specialTaskList" },
+  "input" : "arbitrary-string-that-is-meaningful-to-the-workflow",
+  "executionStartToCloseTimeout" : "1800",
+  "tagList" : [ "music purchase", "digital", "ricoh-the-dog" ],
+  "taskStartToCloseTimeout" : "1800",
+  "childPolicy" : "TERMINATE"
+} 
+```
+- if successful: return runId
+- can signal by runId
 
 # Set Task Priority
+- default: based upon arrival time
+- priority
+  - for workflows
+  - for activities
+- from "-2147483648" to "2147483647", default 0
+
+## Set task priority for WF
+
+## Set task priority for Activities
+
+## Actions that Return Task Priority Information
 
 # Handle Error
+## Validate Errors
+## Errors in Enacting Action or Decisions
+## Timeouts
+## Errors raised by user code
+## Errors related to closing a workflow execution
