@@ -83,3 +83,54 @@
   - periodically
   - keep alive 60s
   - suitable for high-volume task processing
+
+# Versioning
+- different implementations/variations of the same workflow/activity
+- running simultaneously
+- eg
+  - test & prod
+  - basic & premium
+- specify version at registration time
+- free-form string, scheme
+
+## Task Lists
+- each version can use different set of tasklists
+
+# Signals
+- inject info inot a running workflow execution
+- sth has changed/ external event
+- definition
+  - name
+  - data
+- decider could recognize the signal event (WorkflowExecutionSignaled)
+- signaling
+  - SignalWorkflowExecution action
+  - SignalExternalWorkflowExecution decision
+- applications
+  - pausing, resuming
+  - provide info -> logic
+  - change order quantities after placed, but before ship
+
+# Child Workflows
+- brake complicated workflows
+- manageable
+- reusable
+- initialed by (parent) WF
+  - StartChildWorkflowExecution decision
+  - policy: TERMINATE, REQUEST_CANCEL, ABANDON
+
+# Markers
+- custom record history
+- decider uses the RecordMarker decision
+  - name
+  - desired data
+  - notifies SWF: RespondDecisionTaskCompleted action
+- eg
+  - counter
+  - progress: results
+  - summarized
+
+# Tags
+- associate to execution
+- for later query
+
