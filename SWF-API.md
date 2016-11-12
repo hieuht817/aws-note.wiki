@@ -92,20 +92,80 @@
 - CountPendingDecisionTasks
 
 # Create Basic WF
+- Modeling Workflow, registering 
+  - WF type
+  - Activity types
+- Dev & launch activity Workers
+- Dev & launch Deciders
+- Dev & launch WF Starters
+  - app that start WF executions
 
 # Registering Domain
+- the scope
+- by Console or RegisterDomain api
+- 
 
 # Setting Timeout
+- limit: a year = NONE
+- WF Execution & Decision Task Timeouts: 
+  - set when registering
+- Activity Task Timeouts
 
 # Registering WF Type
+- name, version -> unique identifier for WF type
+- 
 
 # Registering Activity Type
 
 # Lambda Tasks
+- fully managed compute service
+- run code in response to Events from
+  - S3
+  - DynamoDB
+  - Kinesis
+  - SNS
+  - Cognito
+
+- Benefits
+  - no need registering & versioning
+  - reuse existing Lambda
+  - called directly, no need implement worker
+  - metrics & logs
+- Limit
+  - just some regions
+  - support only SWF HTTP API
 
 # Develope Worker
+- implement 1 or more activity types
+- get tasks from SWF
+- perform
+- task provides data
+- managed by dev
+- any language, any platform
+- should be stateless
+
+## Polling for Activity Tasks
+## Performing the Activity Task
+## Reporting Activity Task Heartbeats
+## Completing or Falling
+## Launching Activity Workers
 
 # Develop Decider
+- coordination logic
+- task
+  - include WF execution history
+- Interprets the history
+-  Applies logic
+  - based on history
+  - makes decisions (Decision structure)
+  - completes decision task & -> list of decisions
+
+## Defining Coordination Logic
+## Polling for Decision Tasks
+## Applying logic
+## Responding with Decisions
+## Closing WF Execution
+## Launching Deciders
 
 # Start WF Executions
 
