@@ -10,7 +10,19 @@
 - aws sdk
 
 # Implementing Workflow
+## Design Workflow
+- What are steps?
+- each step as an Activity
+- workflow & workflow starter
+- activities & activities starter
 
+## Set up Workflow code
+- 
+## Register Workflow
+
+## Poll for Decisions
+
+## Start Execution
 # Implement Activities
 
 # Implement Task Poller
