@@ -65,11 +65,15 @@
 ## MD5 Message-Digest
 
 # Long Polling
+- Enabling: ReceiveMessageWaitTimeSeconds
 
 # Delay Queues
+- postpone the delivery: DelaySeconds
 
 # Message timers
+- initial invisibility period
 
 # Large Msg using S3
-
+- up to 2 GB
+- 
 # JMS with SQS
